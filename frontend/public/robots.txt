@@ -1,0 +1,12 @@
+ ============================================
+ public/robots.txt
+ ============================================
+ User-agent: *
+ Allow: /
+ Disallow: /admin
+ Disallow: /dashboard
+ Disallow: /profile
+ Disallow: /my-applications
+ Disallow: /saved-jobs
+
+Sitemap: https://yourjobboard.com/api/v1/sitemap.xml
