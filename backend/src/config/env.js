@@ -8,7 +8,7 @@ dotenv.config();
 const env = {
   nodeEnv: process.env.NODE_ENV || 'development',
   port: parseInt(process.env.PORT, 10) || 5000,
-  mongoUri: process.env.MONGO_URI || 'mongodb://localhost:27017/jobboard',
+  mongoUri: process.env.MONGO_URI || 'mongodb://mongodb:27017/jobboard',
   jwt: {
     secret: process.env.JWT_SECRET,
     expire: process.env.JWT_EXPIRE || '15m',
